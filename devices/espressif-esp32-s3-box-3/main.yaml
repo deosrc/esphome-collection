@@ -131,8 +131,8 @@ touchscreen:
     calibration:
       x_min: 0
       y_min: 0
-      x_max: 240
-      y_max: 320
+      x_max: 320
+      y_max: 240
     on_update:
       - lambda: |-
           for (auto touch: touches)  {
